@@ -1,39 +1,66 @@
-# 🎧 SupportDesk AI
+# 🚀 KoraDesk
 
 ### Plataforma inteligente de gerenciamento de chamados e suporte técnico
 
-O **SupportDesk AI** é uma aplicação web desenvolvida para centralizar e otimizar o atendimento de suporte técnico em empresas.
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" />
+</p>
 
-A plataforma permite gerenciar chamados, usuários, equipes, prioridades, prazos de atendimento e histórico de solicitações. Além disso, utiliza Inteligência Artificial para auxiliar na classificação de problemas e sugerir possíveis soluções.
+O **KoraDesk** é uma plataforma de HelpDesk desenvolvida para centralizar e otimizar o atendimento de suporte técnico em empresas.
 
-O projeto tem como objetivo aplicar tecnologias modernas do ecossistema .NET e desenvolvimento Full Stack, seguindo boas práticas de arquitetura, segurança e organização de código.
+A proposta é oferecer um ambiente onde organizações possam registrar, acompanhar e gerenciar solicitações de suporte, conectando usuários, técnicos e equipes em um único sistema.
+
+O projeto também prevê a utilização de Inteligência Artificial para auxiliar na classificação de problemas, identificação de prioridades e recomendação de possíveis soluções.
+
+Mais do que desenvolver um CRUD, o objetivo é construir uma aplicação próxima de um produto SaaS real, aplicando boas práticas de engenharia de software, arquitetura e desenvolvimento Full Stack.
 
 ---
 
-## 🎯 Objetivos do projeto
+## 📌 Sobre o projeto
+
+| Informação | Descrição |
+|---|---|
+| Nome | KoraDesk |
+| Categoria | HelpDesk / SaaS |
+| Backend | C# / ASP.NET Core |
+| Banco de dados | PostgreSQL |
+| Frontend | React / TypeScript (planejado) |
+| Inteligência Artificial | Planejada |
+| Status | Em desenvolvimento |
+
+## 🎯 Objetivos
 
 - Desenvolver uma aplicação Full Stack utilizando C# e React.
-- Aprofundar conhecimentos em orientação a objetos e ASP.NET Core.
+- Aprofundar conhecimentos em orientação a objetos.
 - Trabalhar com APIs REST e integração com banco de dados.
-- Implementar autenticação e autorização.
 - Aplicar arquitetura em camadas e princípios SOLID.
+- Implementar autenticação e autorização.
 - Desenvolver testes automatizados.
 - Integrar recursos de Inteligência Artificial.
 - Aprender Docker, CI/CD e publicação de aplicações.
+- Construir um produto com potencial comercial no modelo SaaS.
 
-## 🚀 Funcionalidades
+---
 
-### Gestão de chamados
+## ⚙️ Funcionalidades
 
-- [ ] Abertura de chamados.
+### 🎫 Gestão de chamados
+
+- [x] Criação de chamados.
+- [x] Listagem de chamados.
+- [x] Filtro de chamados por título.
+- [ ] Consulta individual por ID.
+- [ ] Filtro por descrição.
+- [ ] Filtro por prioridade e status.
 - [ ] Edição e acompanhamento de solicitações.
 - [ ] Atribuição de chamados aos técnicos.
-- [ ] Controle de status e prioridades.
 - [ ] Histórico de alterações.
 - [ ] Comentários públicos e internos.
 - [ ] Anexos de arquivos.
 
-### Gestão de usuários
+### 👥 Gestão de usuários
 
 - [ ] Cadastro e gerenciamento de usuários.
 - [ ] Autenticação e logout.
@@ -41,7 +68,7 @@ O projeto tem como objetivo aplicar tecnologias modernas do ecossistema .NET e d
 - [ ] Perfis de administrador, técnico e solicitante.
 - [ ] Gerenciamento de equipes.
 
-### Gestão de atendimento
+### 📊 Gestão de atendimento
 
 - [ ] Categorias de chamados.
 - [ ] Controle de SLA.
@@ -49,141 +76,31 @@ O projeto tem como objetivo aplicar tecnologias modernas do ecossistema .NET e d
 - [ ] Dashboard gerencial.
 - [ ] Relatórios de atendimento.
 
-### Inteligência Artificial
+### 🤖 Inteligência Artificial
 
 - [ ] Classificação automática de chamados.
 - [ ] Sugestão de prioridades.
 - [ ] Resumo de solicitações.
 - [ ] Recomendações de possíveis soluções.
-- [ ] Assistente para técnicos.
+- [ ] Assistente inteligente para técnicos.
+
+---
 
 ## 🛠️ Tecnologias
 
 ### Backend
 
 - C#
-- .NET 10 LTS
+- .NET 10
 - ASP.NET Core Web API
 - Entity Framework Core
-- SignalR
-
-### Frontend
-
-- React
-- TypeScript
-- Tailwind CSS
 
 ### Banco de dados
 
 - PostgreSQL
 
-### Ferramentas e qualidade
+### Frontend (planejado)
 
-- Visual Studio 2026
-- Git e GitHub
-- Docker
-- Postman
-- Swagger / OpenAPI
-- xUnit
-- GitHub Actions
-
-## 🏗️ Arquitetura
-
-O projeto utilizará uma arquitetura em camadas, com separação de responsabilidades.
-
-```text
-SupportDesk/
-│
-├── backend/
-│   ├── SupportDesk.API/
-│   ├── SupportDesk.Domain/
-│   ├── SupportDesk.Application/
-│   ├── SupportDesk.Infrastructure/
-│   └── SupportDesk.Tests/
-│
-├── frontend/
-│   └── supportdesk-web/
-│
-├── docs/
-│   ├── 01-visao-geral.md
-│   ├── 02-requisitos.md
-│   ├── 03-regras-de-negocio.md
-│   ├── 04-modelagem-banco.md
-│   └── 05-arquitetura.md
-│
-├── docker-compose.yml
-├── .gitignore
-└── README.md
-```
-
-### Responsabilidades das camadas
-
-| Camada         | Responsabilidade                               |
-| -------------- | ---------------------------------------------- |
-| API            | Receber requisições e disponibilizar endpoints |
-| Domain         | Entidades e regras fundamentais de negócio     |
-| Application    | Casos de uso e serviços da aplicação           |
-| Infrastructure | Banco de dados e integrações externas          |
-| Tests          | Testes automatizados                           |
-
-## 🧠 Inteligência Artificial
-
-A IA será utilizada como ferramenta de apoio ao atendimento.
-
-Ela poderá analisar as descrições dos chamados, identificar categorias prováveis, sugerir prioridades e recomendar soluções.
-
-Todas as sugestões deverão ser avaliadas por um usuário autorizado antes de serem aplicadas.
-
-## 📅 Roadmap de desenvolvimento
-
-- [x] Definição da ideia e tecnologias.
-- [ ] Etapa 1 — Planejamento e modelagem.
-- [ ] Etapa 2 — Estruturação do Backend.
-- [ ] Etapa 3 — Autenticação e usuários.
-- [ ] Etapa 4 — Gestão de chamados.
-- [ ] Etapa 5 — Equipes e atribuições.
-- [ ] Etapa 6 — Comentários, anexos e histórico.
-- [ ] Etapa 7 — SLA e notificações.
-- [ ] Etapa 8 — Desenvolvimento do Frontend.
-- [ ] Etapa 9 — Dashboard e relatórios.
-- [ ] Etapa 10 — Integração com IA.
-- [ ] Etapa 11 — Comunicação em tempo real com SignalR.
-- [ ] Etapa 12 — Testes automatizados.
-- [ ] Etapa 13 — Docker e CI/CD.
-- [ ] Etapa 14 — Publicação e documentação final.
-
-## 🔐 Segurança
-
-O projeto prevê:
-
-- Armazenamento seguro de senhas.
-- Autenticação e autorização.
-- Proteção dos endpoints.
-- Validação de dados.
-- Controle de acesso aos chamados.
-- Isolamento de dados por organização.
-- Proteção de informações sensíveis.
-
-## 💻 Ambiente de desenvolvimento
-
-O desenvolvimento será realizado utilizando:
-
-- Visual Studio 2026.
-- .NET 10 SDK.
-- PostgreSQL.
-- Node.js LTS.
-- Git e GitHub.
-
-## 📚 Objetivo educacional
-
-Este projeto está sendo desenvolvido como uma iniciativa prática de aprofundamento em programação C#, desenvolvimento Full Stack e engenharia de software.
-
-A proposta é construir uma aplicação realista, evoluindo gradualmente desde o planejamento e modelagem até os testes e publicação.
-
-## 📌 Status
-
-**Em desenvolvimento — Etapa 1: Planejamento e modelagem.**
-
----
-
-Desenvolvido como projeto de estudo e portfólio profissional.
+- React
+- TypeScript
+- Tail
