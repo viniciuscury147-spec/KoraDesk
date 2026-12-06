@@ -72,9 +72,9 @@ O projeto também prevê o uso de **Inteligência Artificial** para auxiliar na 
 - [x] Criação de chamados.
 - [x] Listagem de chamados.
 - [x] Filtro de chamados por título.
-- [ ] Consulta individual por ID.
-- [ ] Filtro por descrição.
-- [ ] Filtro por prioridade e status.
+- [x] Consulta individual por ID.
+- [x] Filtro por descrição.
+- [x] Filtro por prioridade e status.
 - [ ] Edição e acompanhamento de solicitações.
 - [ ] Atribuição de chamados aos técnicos.
 - [ ] Histórico de alterações.
