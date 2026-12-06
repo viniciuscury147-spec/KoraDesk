@@ -130,4 +130,12 @@ public class Ticket
         Status = newStatus;
         UpdatedAt = DateTime.UtcNow;
     }
+
+    //Alterar a prioridade.
+    public void ChangePriority(TicketPriority newPriority)
+    {
+       
+        Priority = newPriority;
+        UpdatedAt = DateTime.UtcNow;
+    }
 }
