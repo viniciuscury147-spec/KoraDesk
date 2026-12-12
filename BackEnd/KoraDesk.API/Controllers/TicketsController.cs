@@ -12,7 +12,7 @@ namespace KoraDesk.API.Controllers;
 [Route("api/[controller]")]
 public class TicketsController : ControllerBase
 {
-    private readonly KoraDeskDbContext _context;
+    private readonly KoraDeskDbContext _context;    
 
     public TicketsController(KoraDeskDbContext context)
     {
